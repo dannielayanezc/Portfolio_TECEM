@@ -278,7 +278,7 @@ En móvil: menú a pantalla completa con fondo aurora y enlaces en Capsule; las 
 - Contenedores grandes y bloques destacados: 24 px.
 - Imágenes y paneles dentro de cada proyecto: 20–28 px en escritorio y 10–14 px en móvil.
 - Campos de formulario: 14 px.
-- **Motivo gráfico:** un conejito sobre una flor, en líneas finas rosas (`#FFA4D0`) con destellos y un brillo rosa suave. Aparece en la navegación, en el footer (para volver al inicio) y como favicon.
+- **Motivo gráfico:** un conejito sobre una flor, en líneas finas rosas (`#FFA4D0`) con destellos y un brillo rosa suave. Aparece en la navegación, en el footer (para volver al inicio) y como favicon; en la pestaña se usa una versión con líneas azul claro (`#B3DBFF`) sobre un círculo azul noche, legible en tamaño pequeño y unida a los azules de la marca.
 
 ## Components
 
